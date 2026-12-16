@@ -178,9 +178,7 @@ Statistics lets you learn about a big group by looking at a small part of it. Th
 
 #### The Vocabulary
 
-- **Prediction interval:** A range likely to contain a single new observation; wider than a confidence interval for the mean.
 - **Population:** everyone or everything you want to draw a conclusion about. All units shipped this year; all visitors to the site; all adults in a country.
-- **SKU (Stock Keeping Unit):** A product code; an identifier, not a number to average.
 - **Sample:** the part you actually measured.
 - **Parameter:** a number describing the population (the true average battery life of every unit built). Usually unknown, written with Greek letters: $\mu$ (mean), $\sigma$ (standard deviation), $p$ (proportion).
 - **Statistic:** a number computed from the sample (the average of the 12 units you tested), written with Latin letters: $\bar x$, $s$, $\hat p$. A statistic is your *estimate* of a parameter.
@@ -2434,6 +2432,7 @@ In SciPy, every distribution has `.pmf`/`.pdf`, `.cdf`, `.sf` ($= 1 - \text{cdf}
 - **Posterior:** In Bayesian statistics, the updated distribution of a parameter after seeing data.
 - **Post-hoc test:** A follow-up test after ANOVA to find which groups differ, such as Tukey's HSD.
 - **Power:** The probability a test detects an effect of a given size when it exists; $1 - \beta$.
+- **Prediction interval:** A range likely to contain a single new observation; wider than a confidence interval for the mean.
 - **Pre-registration:** Recording hypotheses and analysis plans before collecting data.
 - **Prior:** In Bayesian statistics, the distribution of a parameter before seeing the data.
 - **Probability:** A number from 0 to 1 measuring how likely an event is.
@@ -2477,6 +2476,7 @@ In SciPy, every distribution has `.pmf`/`.pdf`, `.cdf`, `.sf` ($= 1 - \text{cdf}
 - **Sequential test (always-valid test):** A test designed to allow repeated looks without inflating false positives.
 - **Simpson's paradox:** A trend in every subgroup that reverses or vanishes when groups are combined.
 - **Skewness:** A measure of asymmetry in a distribution.
+- **SKU (Stock Keeping Unit):** A product code; an identifier, not a number to average.
 - **Spearman correlation ($\rho$):** Correlation of ranks; measures monotonic association.
 - **Special-cause variation:** Variation from a specific change in a process (Shewhart).
 - **Specificity:** The fraction of true negatives a test correctly clears.
