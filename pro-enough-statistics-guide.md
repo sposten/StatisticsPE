@@ -2144,9 +2144,9 @@ Jordan's first draft of the Part 6 report said "lockups fell 41%." What caught i
 | Poisson $(\lambda)$ | events per interval | $\lambda$, $\lambda$ | `stats.poisson(lam)` | `=POISSON.DIST(k,lam,cum)` |
 | Normal $(\mu, \sigma)$ | sums, averages, errors | $\mu$, $\sigma^2$ | `stats.norm(mu, sd)` | `=NORM.DIST(x,mu,sd,TRUE)` |
 | Exponential (mean $\theta$) | waiting time, random failure | $\theta$, $\theta^2$ | `stats.expon(scale=theta)` | `=EXPON.DIST(x,1/theta,TRUE)` |
-| t (df) | means with estimated SD | 0, $\frac{df}{df-2}$ | `stats.t(df)` | `=T.DIST(x,df,TRUE)` |
+| t (df) | means with estimated SD | 0 ($\text{df} > 1$), $\frac{\text{df}}{\text{df}-2}$ ($\text{df} > 2$) | `stats.t(df)` | `=T.DIST(x,df,TRUE)` |
 | Chi-square (df) | counts, variances | df, 2df | `stats.chi2(df)` | `=CHISQ.DIST(x,df,TRUE)` |
-| Beta $(a, b)$ | Bayesian proportion | $\frac{a}{a+b}$ | `stats.beta(a, b)` | `=BETA.DIST(x,a,b,TRUE)` |
+| Beta $(a, b)$ | Bayesian proportion | $\frac{a}{a+b}$, $\frac{ab}{(a+b)^2(a+b+1)}$ | `stats.beta(a, b)` | `=BETA.DIST(x,a,b,TRUE)` |
 
 In SciPy, every distribution has `.pmf`/`.pdf`, `.cdf`, `.sf` ($= 1 - \text{cdf}$), `.ppf` (inverse CDF), `.mean()`, `.std()` and `.rvs()`.
 
