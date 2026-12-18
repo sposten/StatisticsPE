@@ -156,7 +156,7 @@ out = (xbar > ucl) | (xbar < lcl)
 ax.plot(idx[out], xbar[out], "o", color=RED, ms=7)
 for y, lab in ((center, "center"), (ucl, "UCL"), (lcl, "LCL")):
     ax.axhline(y, color=INK if lab == "center" else RED, lw=1, ls="-" if lab == "center" else "--")
-    ax.text(30.6, y, lab, va="center", fontsize=9)
+    ax.text(1.01, y, lab, transform=ax.get_yaxis_transform(), va="center", fontsize=9)
 ax.axvline(22.5, color=GRAY, lw=1, ls=":")
 ax.set_xlabel("subgroup (5 parts each)"); ax.set_ylabel("mean thickness (µm)")
 save(fig, "fig10_control_chart")
@@ -171,7 +171,7 @@ for i in range(25):
     ps = [proportions_ztest([a[:L * step].sum(), b[:L * step].sum()], [L * step, L * step])[1] for L in range(1, looks + 1)]
     hit = min(ps) < 0.05; crossed += hit
     ax.plot(range(1, looks + 1), ps, color=RED if hit else GRAY, lw=1.6 if hit else 1, alpha=0.9 if hit else 0.6)
-ax.axhline(0.05, color=INK, ls="--", lw=1); ax.set_yscale("log"); ax.set_ylim(0.003, 1.05)
+ax.axhline(0.05, color=INK, ls="--", lw=1); ax.set_yscale("log"); ax.set_ylim(0.002, 1.05)
 ax.set_xlabel("look (thousands of visitors per arm)"); ax.set_ylabel("p-value (log scale)")
 print("fig11 traces crossing 0.05:", crossed, "of 25")
 save(fig, "fig11_peeking")
